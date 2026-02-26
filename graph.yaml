@@ -1,0 +1,6 @@
+version: "1.0"
+nodes:
+  backend:
+    path: "."
+    type: "docker"
+    image: "backend:latest"
